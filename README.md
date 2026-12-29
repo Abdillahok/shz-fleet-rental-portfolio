@@ -102,3 +102,12 @@ Total **16 tabel** saling berelasi:
 - **Frontend:** HTML5, CSS3 (Custom Dark-Steel / Industrial Gold Theme), Bootstrap 3, JavaScript (ES6)
 - **Live Demo Preview:** Pure Static HTML/CSS/JS + `localStorage` (tanpa dependensi server)
 
+---
+
+## Author
+
+- **Abdillah Oktavian Syaputra**
+- Email: [abdioktavian67661@gmail.com](mailto:abdioktavian67661@gmail.com)
+- LinkedIn: [linkedin.com/in/abdillah-oktavian-syaputra-7b5a48261](https://www.linkedin.com/in/abdillah-oktavian-syaputra-7b5a48261)
+- GitHub: [github.com/Abdillahok](https://github.com/Abdillahok)
+
