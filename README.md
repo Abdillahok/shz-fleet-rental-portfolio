@@ -3,7 +3,11 @@
 ![PHP](https://img.shields.io/badge/PHP-8.x-777BB4?style=flat-square&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-MariaDB_10.4+-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Frontend-HTML5_%7C_CSS3_%7C_JS-f59e0b?style=flat-square)
-![Demo](https://img.shields.io/badge/Live_Demo-Static_Preview_(demo/)-10b981?style=flat-square)
+![Demo](https://img.shields.io/badge/Live_Demo-Vercel_%7C_GitHub_Pages-10b981?style=flat-square)
+
+### Live Portfolio Demo
+- **Vercel:** https://shz-fleet-rental-portfolio.vercel.app
+- **GitHub Pages:** https://abdillahok.github.io/shz-fleet-rental-portfolio/
 
 Aplikasi web manajemen penyewaan armada industri (sektor migas, pertambangan, dan logistik site) yang dibangun dengan **PHP Native + MySQLi**. Sistem mendukung penyewaan **individual maupun korporat (B2B)** mulai dari katalog armada, keranjang multi-unit, validasi ketersediaan tanggal, permintaan penawaran khusus (*quote request*), penerbitan kontrak/SPA, pelacakan pembayaran & invoice, hingga manajemen perawatan armada dan laporan admin.
 

@@ -1,0 +1,5 @@
+# Upload ONLY the static demo directory to Vercel
+/*
+!/demo
+!/vercel.json
+
