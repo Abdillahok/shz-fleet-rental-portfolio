@@ -1,0 +1,266 @@
+/* CV SETIA HATI ZIKIR - PAGE SPECIFIC STYLE: index.css */
+
+:root {
+    --industrial-dark: #0c101a;
+    --industrial-gray: #1a2232;
+    --industrial-gold: #f59e0b;
+    --industrial-gold-hover: #d97706;
+    --transition-smooth: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  body {
+    font-family: 'Inter', sans-serif !important;
+    background-color: #fafbfc;
+  }
+
+  /* --- Premium Home specific styles --- */
+  .b2b-mesh-section {
+    background-color: #080c14 !important;
+    background-image: radial-gradient(rgba(245, 158, 11, 0.12) 1px, transparent 1px);
+    background-size: 24px 24px;
+    position: relative;
+    overflow: hidden;
+  }
+  .b2b-mesh-section::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: radial-gradient(circle at 80% 20%, rgba(245, 158, 11, 0.08) 0%, transparent 60%);
+    pointer-events: none;
+  }
+
+  .glass-b2b-card {
+    background: rgba(26, 34, 50, 0.65) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(245, 158, 11, 0.15);
+    border-radius: 12px;
+    padding: 35px 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    transition: var(--transition-smooth);
+    min-height: 230px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+  }
+  .glass-b2b-card::after {
+    content: '';
+    position: absolute;
+    top: -50%; left: -50%; width: 200%; height: 200%;
+    background: linear-gradient(35deg, transparent 45%, rgba(245, 158, 11, 0.1) 50%, transparent 55%);
+    transform: rotate(45deg);
+    transition: transform 0.8s ease;
+    pointer-events: none;
+  }
+  .glass-b2b-card:hover {
+    transform: translateY(-8px) scale(1.02) rotate(1deg);
+    border-color: var(--industrial-gold);
+    box-shadow: 0 15px 35px rgba(245, 158, 11, 0.25);
+  }
+  .glass-b2b-card:hover::after {
+    transform: translate(50%, 50%) rotate(45deg);
+  }
+
+  .creative-fleet-card {
+    background: #111622 !important;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    transition: var(--transition-smooth);
+    margin-bottom: 30px;
+    position: relative;
+  }
+  .creative-fleet-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 16px;
+    padding: 1px;
+    background: linear-gradient(to bottom, rgba(245, 158, 11, 0.3), transparent);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+  }
+  .creative-fleet-card:hover {
+    transform: translateY(-10px) perspective(1000px) rotateX(2deg);
+    box-shadow: 0 20px 40px rgba(245, 158, 11, 0.15);
+    border-color: rgba(245, 158, 11, 0.2);
+  }
+  .creative-fleet-card:hover::before {
+    opacity: 1;
+  }
+  .creative-fleet-card img {
+    transition: var(--transition-smooth);
+  }
+  .creative-fleet-card:hover img {
+    transform: scale(1.06);
+  }
+
+  .spec-badge {
+    background-color: rgba(245, 158, 11, 0.08);
+    border: 1px solid rgba(245, 158, 11, 0.15);
+    color: #fcd34d;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-transform: uppercase;
+    display: inline-block;
+    transition: all 0.3s ease;
+  }
+  .creative-fleet-card:hover .spec-badge {
+    background-color: var(--industrial-gold);
+    color: #121824;
+    transform: scale(1.05);
+  }
+
+  .premium-slider-indicator {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    position: absolute;
+    bottom: 35px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    background: rgba(12, 16, 26, 0.6);
+    padding: 10px 20px;
+    border-radius: 30px;
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.08);
+  }
+  .carousel-dot {
+    width: 24px !important;
+    height: 4px !important;
+    border-radius: 2px !important;
+    background-color: rgba(255,255,255,0.3) !important;
+    display: inline-block;
+    cursor: pointer;
+    transition: all 0.4s ease;
+  }
+  .carousel-dot.active {
+    width: 48px !important;
+    background-color: var(--industrial-gold) !important;
+    box-shadow: 0 0 10px var(--industrial-gold);
+  }
+
+  .custom-skew-image-wrap {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+    border: 1px solid rgba(255,255,255,0.06);
+    transition: var(--transition-smooth);
+    z-index: 2;
+  }
+  .custom-skew-image-wrap::before {
+    content: '';
+    position: absolute;
+    top: 20px; left: -20px;
+    width: 100%; height: 100%;
+    border: 2px solid var(--industrial-gold);
+    border-radius: 16px;
+    z-index: -1;
+    transition: var(--transition-smooth);
+    transform: skewX(-4deg);
+  }
+  .col-md-6:hover .custom-skew-image-wrap::before {
+    transform: translate(8px, 8px) skewX(-4deg);
+    box-shadow: 0 0 20px rgba(245,158,11,0.4);
+  }
+
+  .service-item {
+    display: flex;
+    gap: 22px;
+    margin-bottom: 30px;
+    padding: 15px;
+    border-radius: 10px;
+    transition: var(--transition-smooth);
+    border: 1px solid transparent;
+  }
+  .service-item:hover {
+    background: rgba(255, 255, 255, 0.02);
+    border-color: rgba(245, 158, 11, 0.1);
+    transform: translateX(6px);
+  }
+  .service-icon {
+    width: 52px;
+    height: 52px;
+    background-color: rgba(245, 158, 11, 0.1);
+    border: 1px solid rgba(245, 158, 11, 0.2);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--industrial-gold);
+    font-size: 22px;
+    flex-shrink: 0;
+    transition: all 0.4s ease;
+    box-shadow: 0 0 15px rgba(245, 158, 11, 0.05);
+  }
+  .service-item:hover .service-icon {
+    background-color: var(--industrial-gold);
+    color: #121824;
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 0 20px rgba(245, 158, 11, 0.35);
+  }
+
+  .form-dark-control {
+    background-color: #f8fafc !important;
+    border: 1px solid #e2e8f0 !important;
+    color: #1e293b !important;
+    border-radius: 6px !important;
+    height: 48px !important;
+    font-size: 14px !important;
+  }
+  .form-dark-control:focus {
+    border-color: var(--industrial-gold) !important;
+    box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.15) !important;
+  }
+
+  /* --- Premium Button Custom Hover Effects --- */
+  .btn-shz-amber {
+    background: var(--industrial-gold) !important;
+    color: #121824 !important;
+    font-weight: 800 !important;
+    font-size: 14px !important;
+    text-transform: uppercase !important;
+    border-radius: 6px !important;
+    border: none !important;
+    transition: var(--transition-smooth) !important;
+    box-shadow: 0 4px 12px rgba(245, 158, 11, 0.2) !important;
+    display: inline-block;
+    text-align: center;
+  }
+
+  .btn-shz-amber:hover {
+    background: var(--industrial-gold-hover) !important;
+    color: #121824 !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 20px rgba(245, 158, 11, 0.35) !important;
+    text-decoration: none !important;
+  }
+
+  .btn-shz-outline {
+    border: 2px solid white !important;
+    color: white !important;
+    font-weight: 800 !important;
+    font-size: 14px !important;
+    text-transform: uppercase !important;
+    border-radius: 6px !important;
+    background: transparent !important;
+    transition: var(--transition-smooth) !important;
+    display: inline-block;
+    text-align: center;
+  }
+
+  .btn-shz-outline:hover {
+    background: white !important;
+    color: #121824 !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 20px rgba(255, 255, 255, 0.15) !important;
+    text-decoration: none !important;
+  }

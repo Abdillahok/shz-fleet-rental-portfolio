@@ -1,0 +1,290 @@
+/* CV SETIA HATI ZIKIR - PAGE SPECIFIC STYLE: car-listing.css */
+/* Grid Card Layout */
+
+:root {
+  --industrial-dark: #0c101a;
+  --industrial-gray: #1a2232;
+  --industrial-gold: #f59e0b;
+  --industrial-gold-hover: #d97706;
+  --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+body {
+  font-family: 'Inter', sans-serif !important;
+  background-color: #0c101a;
+  color: white;
+}
+
+/* ═══ GRID CONTAINER ═══ */
+.listing-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+/* ═══ CARD (Vertical / Compact) ═══ */
+.listing-card {
+  background-color: #1a2232;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  transition: var(--transition-smooth);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.listing-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(245, 158, 11, 0.15);
+  border-color: rgba(245, 158, 11, 0.25);
+}
+
+/* ═══ IMAGE (Top of card) ═══ */
+.listing-img-box {
+  position: relative;
+  width: 100%;
+  height: 150px;
+  overflow: hidden;
+  flex-shrink: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+.listing-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease, opacity 0.2s ease;
+}
+.listing-card:hover .listing-img-box img {
+  transform: scale(1.05);
+}
+
+/* ═══ DETAILS (Below image) ═══ */
+.listing-details {
+  padding: 16px 18px 18px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.listing-details h5 {
+  margin: 0 0 6px;
+}
+.listing-details h5 a {
+  color: white !important;
+  font-weight: 800;
+  font-size: 14px;
+  text-transform: uppercase;
+  transition: var(--transition-smooth);
+  text-decoration: none;
+  line-height: 1.3;
+}
+.listing-details h5 a:hover {
+  color: var(--industrial-gold) !important;
+}
+.listing-price {
+  font-size: 14px;
+  color: var(--industrial-gold);
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+/* ═══ SPECS ROW ═══ */
+.listing-specs {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.listing-specs li {
+  font-size: 11px;
+  color: #94a3b8;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.listing-specs li i {
+  color: var(--industrial-gold);
+  font-size: 11px;
+}
+
+/* ═══ ACTION BUTTONS ═══ */
+.card-actions {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.btn-add-cart {
+  flex: 1;
+  min-width: 0;
+}
+.btn-detail-link {
+  white-space: nowrap;
+  font-size: 12px !important;
+}
+
+/* ═══ SIDEBAR ═══ */
+.sidebar-box {
+  background-color: #1a2232;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 25px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+.sidebar-box h5 {
+  color: white;
+  font-weight: 800;
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  padding-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.sidebar-box h5 i {
+  color: var(--industrial-gold);
+}
+.form-dark {
+  background-color: #0c101a !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  color: white !important;
+  height: 44px !important;
+  border-radius: 6px !important;
+  font-size: 13px !important;
+}
+.form-dark:focus {
+  border-color: var(--industrial-gold) !important;
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.15) !important;
+}
+
+/* ═══ RESPONSIVE ═══ */
+@media (max-width: 991px) {
+  .listing-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 768px) {
+  .listing-grid {
+    grid-template-columns: 1fr;
+  }
+  .listing-img-box {
+    height: 180px;
+  }
+}
+
+/* Fleet Year Variant Selector Dropdown */
+.fleet-year-selector {
+  background-color: #0c101a;
+  color: var(--industrial-gold);
+  border: 1.5px solid rgba(245, 158, 11, 0.35);
+  border-radius: 6px;
+  padding: 5px 12px;
+  font-size: 13px;
+  font-weight: 700;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  outline: none;
+  transition: var(--transition-smooth);
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23f59e0b' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  padding-right: 30px;
+}
+.fleet-year-selector:hover,
+.fleet-year-selector:focus {
+  border-color: var(--industrial-gold);
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.12);
+  background-color: rgba(245, 158, 11, 0.06);
+}
+.fleet-year-selector option {
+  background-color: #1a2232;
+  color: white;
+  font-weight: 600;
+  padding: 8px;
+}
+
+/* Fleet Variant Info Badge */
+.fleet-variant-info {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(245, 158, 11, 0.06);
+  border: 1px solid rgba(245, 158, 11, 0.18);
+  border-radius: 6px;
+  padding: 6px 14px;
+  margin-bottom: 16px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #94a3b8;
+  transition: var(--transition-smooth);
+}
+.fleet-variant-info i {
+  color: var(--industrial-gold);
+  font-size: 13px;
+}
+.fleet-variant-info strong {
+  color: var(--industrial-gold);
+}
+
+/* ═══ CATEGORY TABS ═══ */
+.shz-tab-scroll {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.shz-tab {
+  background-color: transparent;
+  border: 1.5px solid rgba(255, 255, 255, 0.1);
+  color: #94a3b8;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 7px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  font-family: 'Inter', sans-serif;
+  outline: none;
+  white-space: nowrap;
+}
+.shz-tab:hover {
+  border-color: rgba(245, 158, 11, 0.4);
+  color: var(--industrial-gold);
+  background-color: rgba(245, 158, 11, 0.06);
+}
+.shz-tab.active {
+  background: var(--industrial-gold);
+  border-color: var(--industrial-gold);
+  color: #0c101a;
+}
+
+/* ═══ GRID: 3 cols in col-md-8 ═══ */
+.listing-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+@media (max-width: 1200px) {
+  .listing-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 768px) {
+  .listing-grid {
+    grid-template-columns: 1fr;
+  }
+  .shz-tab-scroll {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 4px;
+  }
+}

@@ -1,0 +1,302 @@
+/* CV SETIA HATI ZIKIR - PAGE SPECIFIC STYLE: regist.css */
+
+.reg-card {
+    background: rgba(26, 34, 50, 0.6) !important;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    padding: 50px 40px;
+    margin-top: 30px;
+    margin-bottom: 50px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+.reg-title {
+    font-weight: 900;
+    color: white !important;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 28px;
+}
+.reg-card p.text-muted {
+    color: #94a3b8 !important;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+.reg-selector {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+.reg-selector button {
+    flex: 1;
+    padding: 20px 15px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(255, 255, 255, 0.02);
+    font-weight: 750;
+    color: #cbd5e1;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+}
+.reg-selector button:hover {
+    border-color: rgba(245, 158, 11, 0.4);
+    color: var(--industrial-gold);
+    background: rgba(245, 158, 11, 0.02);
+}
+.reg-selector button.active-type {
+    border-color: var(--industrial-gold) !important;
+    background: rgba(245, 158, 11, 0.1) !important;
+    color: var(--industrial-gold) !important;
+    box-shadow: 0 0 25px rgba(245, 158, 11, 0.25) !important;
+}
+.reg-selector button i {
+    font-size: 28px;
+    color: var(--industrial-gold);
+    transition: transform 0.3s;
+}
+.reg-selector button:hover i {
+    transform: scale(1.1);
+}
+.form-group label {
+    font-weight: 600;
+    color: #cbd5e1 !important;
+    margin-bottom: 8px;
+    font-size: 13px;
+    letter-spacing: 0.3px;
+}
+.form-control {
+    background-color: rgba(12, 16, 26, 0.5) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    color: white !important;
+    border-radius: 8px !important;
+    padding: 12px 16px !important;
+    height: 48px !important;
+    font-size: 14px !important;
+    transition: all 0.3s ease !important;
+}
+.form-control:focus {
+    border-color: var(--industrial-gold) !important;
+    background-color: rgba(12, 16, 26, 0.8) !important;
+    box-shadow: 0 0 15px rgba(245, 158, 11, 0.15) !important;
+    outline: none !important;
+}
+textarea.form-control {
+    height: auto !important;
+    min-height: 100px !important;
+}
+input[type="file"] {
+    color: #94a3b8 !important;
+    font-size: 13px;
+}
+.section-subtitle {
+    background: rgba(255, 255, 255, 0.03) !important;
+    padding: 14px 20px;
+    border-radius: 8px;
+    margin-top: 35px;
+    margin-bottom: 20px;
+    font-weight: 800;
+    color: white !important;
+    border-left: 4px solid var(--industrial-gold) !important;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.section-subtitle i {
+    color: var(--industrial-gold);
+    font-size: 16px;
+}
+.form-group.checkbox {
+    margin-top: 20px;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.form-group.checkbox input[type="checkbox"] {
+    margin: 0;
+    accent-color: var(--industrial-gold);
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+.form-group.checkbox label {
+    margin: 0;
+    font-size: 13px;
+    color: #94a3b8 !important;
+    font-weight: 500;
+    cursor: pointer;
+}
+.form-group.checkbox label a {
+    color: var(--industrial-gold) !important;
+    text-decoration: none;
+    font-weight: 600;
+}
+.form-group.checkbox label a:hover {
+    text-decoration: underline;
+}
+input[type="submit"].btn {
+    background: var(--industrial-gold) !important;
+    color: #121824 !important;
+    font-weight: 800 !important;
+    font-size: 14px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 14px !important;
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+    box-shadow: 0 4px 15px rgba(245, 158, 11, 0.2) !important;
+    cursor: pointer !important;
+}
+input[type="submit"].btn:hover {
+    background: var(--industrial-gold-hover) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 25px rgba(245, 158, 11, 0.35) !important;
+}
+input[type="submit"].btn:active {
+    transform: translateY(0) !important;
+}
+.modal-footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.06) !important;
+}
+.modal-footer p {
+    color: #94a3b8 !important;
+}
+.modal-footer p a {
+    color: var(--industrial-gold) !important;
+    transition: color 0.3s;
+}
+.modal-footer p a:hover {
+    color: var(--industrial-gold-hover) !important;
+    text-decoration: none;
+}
+
+@media (max-width: 767px) {
+    .reg-card {
+        padding: 30px 20px;
+    }
+    .reg-selector {
+        flex-direction: column;
+    }
+    .reg-title {
+        font-size: 22px;
+    }
+}
+
+/* Custom File Upload Box styled exactly like the screenshot */
+.custom-file-upload-box {
+    position: relative;
+    background: rgba(12, 16, 26, 0.4);
+    border: 2px dashed rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 30px 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+.custom-file-upload-box:hover {
+    border-color: rgba(245, 158, 11, 0.4);
+    background: rgba(245, 158, 11, 0.02);
+}
+.file-box-icon {
+    font-size: 28px;
+    color: #94a3b8;
+    transition: color 0.3s, transform 0.3s;
+}
+.custom-file-upload-box:hover .file-box-icon {
+    color: var(--industrial-gold);
+    transform: scale(1.1);
+}
+.file-box-text {
+    font-size: 13px;
+    color: #94a3b8;
+    font-weight: 600;
+}
+.custom-file-upload-box:hover .file-box-text {
+    color: white;
+}
+.file-box-input {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+    z-index: 5;
+}
+.custom-file-upload-box.has-file .file-box-input {
+    pointer-events: none;
+}
+.file-box-preview {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.file-preview-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    position: relative;
+    z-index: 10;
+}
+.file-preview-thumbnail {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+.file-preview-name {
+    font-size: 12px;
+    color: #cbd5e1;
+    font-weight: 600;
+    max-width: 180px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.file-delete-btn {
+    position: absolute;
+    top: -15px;
+    right: -10px;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #ef4444 !important;
+    color: white !important;
+    border: none !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(239, 68, 68, 0.35);
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    z-index: 20;
+    pointer-events: auto;
+}
+.file-delete-btn:hover {
+    background: #dc2626 !important;
+    transform: scale(1.1);
+    box-shadow: 0 6px 15px rgba(239, 68, 68, 0.5);
+}

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Armada — Portfolio Demo CV. Setia Hati Zikir</title>
+  <meta name="description" content="Katalog interaktif armada industri dengan filter, kalkulator sewa, keranjang simulasi, dan form penawaran B2B.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/font-awesome.min.css">
+  <link rel="stylesheet" href="css/demo.css">
+</head>
+<body>
+
+  <div class="demo-ribbon">
+    <strong>PORTFOLIO DEMO (STATIC PREVIEW):</strong> Seluruh unit, plat nomor, harga, dan transaksi pada halaman ini adalah data dummy.
+    <a href="index.html#arsitektur">Lihat Arsitektur Sistem</a>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <div class="brand-mark">SHZ</div>
+        <div class="brand-text">
+          <span>Setia Hati Zikir</span>
+          <small>Industrial Fleet Rental</small>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="armada.html" class="active">Armada</a></li>
+        <li><a href="layanan.html">Layanan</a></li>
+        <li><a href="tentang-kami.html">Tentang Kami</a></li>
+        <li><a href="index.html#arsitektur">Arsitektur</a></li>
+        <li><a href="index.html#contact">Kontak</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="cart-btn" data-open-cart>
+          <i class="fa fa-shopping-cart" style="color:var(--gold);"></i>
+          <span>Keranjang</span>
+          <span class="cart-badge">0</span>
+        </button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+          <i class="fa fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="pill-badge"><i class="fa fa-truck"></i> Katalog Interaktif</span>
+      <h1>Daftar Armada Industri</h1>
+      <p>Cari dan saring unit berdasarkan merek atau kategori. Klik <strong>Detail &amp; Simulasi Sewa</strong> untuk mencoba kalkulator durasi (min. 30 hari), opsi driver, dan keranjang multi-unit.</p>
+    </div>
+  </section>
+
+  <section class="section section-radial">
+    <div class="container">
+      <div class="filter-bar">
+        <div>
+          <label class="field-label" for="filterSearch">Cari Unit</label>
+          <input type="text" id="filterSearch" class="form-control" placeholder="Contoh: Hilux, Water Truck, Triton...">
+        </div>
+        <div>
+          <label class="field-label" for="filterBrand">Merek</label>
+          <select id="filterBrand" class="form-control">
+            <option value="">Semua Merek</option>
+            <option value="Toyota">Toyota</option>
+            <option value="Mitsubishi">Mitsubishi</option>
+            <option value="Isuzu">Isuzu</option>
+            <option value="Hino">Hino</option>
+          </select>
+        </div>
+        <div>
+          <label class="field-label" for="filterType">Kategori</label>
+          <select id="filterType" class="form-control">
+            <option value="">Semua Kategori</option>
+            <option value="Light Duty Fleet">Light Duty Fleet</option>
+            <option value="Heavy Duty Truck">Heavy Duty Truck</option>
+            <option value="Heavy Hauling">Heavy Hauling</option>
+          </select>
+        </div>
+        <div>
+          <label class="field-label" for="filterSort">Urutkan</label>
+          <select id="filterSort" class="form-control">
+            <option value="default">Default</option>
+            <option value="price-asc">Harga Terendah</option>
+            <option value="price-desc">Harga Tertinggi</option>
+            <option value="year-desc">Tahun Terbaru</option>
+          </select>
+        </div>
+      </div>
+
+      <p id="catalogCount" style="color:var(--text-muted);font-size:13.5px;margin:0 0 22px;font-weight:600;"></p>
+      <div class="grid-3" id="catalogGrid"></div>
+    </div>
+  </section>
+
+  <!-- Simulasi Quote Request B2B -->
+  <section class="section section-mesh" id="quote">
+    <div class="container">
+      <div class="grid-2" style="align-items:center;">
+        <div>
+          <span class="section-tag">Fitur B2B</span>
+          <h2 class="section-title">Permintaan Penawaran Khusus (Quote Request)</h2>
+          <p class="section-subtitle" style="margin-bottom:22px;">Untuk kebutuhan banyak unit atau modifikasi spesifikasi site (IVMS, roll cage, radio komunikasi), perusahaan dapat mengirim pengajuan RFQ melalui portal korporat.</p>
+          <ul class="arch-list" style="font-size:14px;">
+            <li><i class="fa fa-check" style="color:var(--success);margin-right:6px;"></i> Nomor referensi otomatis (<code>kode_quote</code>)</li>
+            <li><i class="fa fa-check" style="color:var(--success);margin-right:6px;"></i> Lampiran dokumen spesifikasi proyek</li>
+            <li><i class="fa fa-check" style="color:var(--success);margin-right:6px;"></i> Tindak lanjut admin ke kontrak resmi (SPA)</li>
+          </ul>
+        </div>
+
+        <div class="form-card">
+          <h3 style="margin:0 0 20px;font-size:19px;font-weight:900;text-transform:uppercase;">Form RFQ B2B (Simulasi)</h3>
+          <form data-demo-form="quote">
+            <div class="grid-2" style="gap:14px;">
+              <div class="form-group">
+                <label class="field-label" for="qCompany">Nama Perusahaan</label>
+                <input id="qCompany" type="text" class="form-control" placeholder="PT. Contoh Energi" required>
+              </div>
+              <div class="form-group">
+                <label class="field-label" for="qPic">Nama PIC</label>
+                <input id="qPic" type="text" class="form-control" placeholder="Nama penanggung jawab" required>
+              </div>
+            </div>
+            <div class="grid-2" style="gap:14px;">
+              <div class="form-group">
+                <label class="field-label" for="qType">Tipe Armada</label>
+                <select id="qType" class="form-control">
+                  <option>Light Duty 4x4 (Double Cabin)</option>
+                  <option>Water Truck 10KL</option>
+                  <option>Vacuum Truck</option>
+                  <option>Mining Dump Truck</option>
+                  <option>Crew Bus 20 Seat</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="field-label" for="qQty">Jumlah Unit</label>
+                <input id="qQty" type="number" min="1" value="3" class="form-control" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="field-label" for="qLoc">Lokasi Site &amp; Estimasi Durasi</label>
+              <input id="qLoc" type="text" class="form-control" placeholder="Contoh: Site Sumatera, 12 Bulan" required>
+            </div>
+            <button type="submit" class="btn btn-gold btn-block"><i class="fa fa-file-text"></i> Kirim Permintaan Penawaran (Demo)</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;">
+        &copy; 2026 Portfolio Demo &mdash; CV. Setia Hati Zikir Industrial Fleet Rental System.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/fleet-data.js"></script>
+  <script src="js/demo-app.js"></script>
+</body>
+</html>
+

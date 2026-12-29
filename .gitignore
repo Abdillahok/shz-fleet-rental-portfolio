@@ -1,0 +1,36 @@
+# Credentials & local configuration (NEVER commit real secrets)
+includes/smtp_config.php
+.env
+.env.*
+
+# Original database dump containing real/private data
+*.sql
+!database/schema.sql
+
+# Uploaded private documents (KTP, KK, NPWP, SIUP, payment proofs, signed contracts, vehicle docs)
+image/id/*
+!image/id/.htaccess
+!image/id/.gitkeep
+image/bukti/*
+!image/bukti/.gitkeep
+admin/img/vehicleimages/*.pdf
+admin/img/vehicleimages/*.jpeg
+admin/img/vehicleimages/*.jpg
+admin/img/vehicleimages/*.png
+!admin/img/vehicleimages/.htaccess
+!admin/img/vehicleimages/.gitkeep
+
+# Sensitive company assets
+assets/images/stempel_shz.png
+
+# Logs, scratch & temp files
+scratch/
+*.log
+error_log
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+node_modules/
+.vercel/
+

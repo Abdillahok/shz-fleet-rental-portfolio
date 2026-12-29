@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layanan Kami — Portfolio Demo CV. Setia Hati Zikir</title>
+  <meta name="description" content="Layanan penyewaan armada industri, alur sewa instan & kontrak B2B, serta wilayah operasional.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/font-awesome.min.css">
+  <link rel="stylesheet" href="css/demo.css">
+</head>
+<body>
+
+  <div class="demo-ribbon">
+    <strong>PORTFOLIO DEMO (STATIC PREVIEW):</strong> Preview statis dari halaman <code>layanan.php</code>.
+    <a href="armada.html">Coba Katalog Interaktif</a>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <div class="brand-mark">SHZ</div>
+        <div class="brand-text">
+          <span>Setia Hati Zikir</span>
+          <small>Industrial Fleet Rental</small>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="armada.html">Armada</a></li>
+        <li><a href="layanan.html" class="active">Layanan</a></li>
+        <li><a href="tentang-kami.html">Tentang Kami</a></li>
+        <li><a href="index.html#arsitektur">Arsitektur</a></li>
+        <li><a href="index.html#contact">Kontak</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="cart-btn" data-open-cart>
+          <i class="fa fa-shopping-cart" style="color:var(--gold);"></i>
+          <span>Keranjang</span>
+          <span class="cart-badge">0</span>
+        </button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+          <i class="fa fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="pill-badge"><i class="fa fa-cogs"></i> Layanan Armada Industri</span>
+      <h1>Solusi Sewa Armada Terpercaya</h1>
+      <p>Penyewaan kendaraan operasional dengan standar keamanan K3LH tinggi untuk sektor migas, pertambangan, dan infrastruktur.</p>
+    </div>
+  </section>
+
+  <section class="section section-mesh">
+    <div class="container">
+      <div class="section-head center">
+        <span class="section-tag">Layanan Utama</span>
+        <h2 class="section-title">Apa yang Kami Tawarkan</h2>
+      </div>
+      <div class="grid-3">
+        <div class="glass-card">
+          <div class="icon-box"><i class="fa fa-file-text"></i></div>
+          <h3>Kontrak Jangka Panjang</h3>
+          <p>Paket sewa bulanan hingga tahunan dengan pemeliharaan berkala, dukungan unit cadangan, dan administrasi kontrak resmi.</p>
+        </div>
+        <div class="glass-card">
+          <div class="icon-box"><i class="fa fa-cogs"></i></div>
+          <h3>Modifikasi Kustom (Site-Spec)</h3>
+          <p>Penyesuaian unit sesuai kebutuhan keselamatan proyek: sistem IVMS, radio komunikasi, roll cage, dan kelengkapan K3.</p>
+        </div>
+        <div class="glass-card">
+          <div class="icon-box"><i class="fa fa-users"></i></div>
+          <h3>Pengemudi Bersertifikasi</h3>
+          <p>Tenaga pengemudi berlisensi (SIM B1/B2), terlatih dalam prosedur HSE serta defensive driving di medan tambang dan migas.</p>
+        </div>
+        <div class="glass-card">
+          <div class="icon-box"><i class="fa fa-wrench"></i></div>
+          <h3>Pemeliharaan &amp; Servis Berkala</h3>
+          <p>Program maintenance terjadwal dan tercatat di sistem untuk memastikan kesiapan unit serta meminimalkan downtime.</p>
+        </div>
+        <div class="glass-card">
+          <div class="icon-box"><i class="fa fa-truck"></i></div>
+          <h3>Mobilisasi &amp; Demobilisasi</h3>
+          <p>Layanan pengiriman dan penarikan unit langsung menuju lokasi site proyek sesuai jadwal operasional pelanggan.</p>
+        </div>
+        <div class="glass-card">
+          <div class="icon-box"><i class="fa fa-laptop"></i></div>
+          <h3>Portal Tracking Digital</h3>
+          <p>Monitoring status booking, verifikasi pembayaran, kontrak SPA, serta invoice melalui dashboard korporat terintegrasi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dual Workflow -->
+  <section class="section section-deep">
+    <div class="container">
+      <div class="section-head center">
+        <span class="section-tag">Alur Kerja</span>
+        <h2 class="section-title">Dua Jalur Penyewaan Armada</h2>
+      </div>
+      <div class="grid-2">
+        <div class="form-card">
+          <h3 style="margin:0 0 22px;font-size:17px;font-weight:900;color:var(--gold-light);text-transform:uppercase;">
+            <i class="fa fa-flash"></i> 1. Jalur Sewa Instan
+          </h3>
+          <div class="step-row">
+            <div class="step-num">1</div>
+            <div>
+              <h5>Pilih Armada &amp; Atur Tanggal</h5>
+              <p>Pilih unit pada katalog dan tentukan tanggal mulai (minimal sewa 30 hari).</p>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-num">2</div>
+            <div>
+              <h5>Cek Ketersediaan Otomatis</h5>
+              <p>Sistem memeriksa bentrok jadwal terhadap tabel <code>cek_booking</code> sebelum checkout.</p>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-num">3</div>
+            <div>
+              <h5>Pembayaran &amp; Kontrak SPA</h5>
+              <p>Unggah bukti pembayaran untuk verifikasi admin, lalu proses dokumen kontrak.</p>
+            </div>
+          </div>
+          <div class="step-row" style="margin-bottom:0;">
+            <div class="step-num">4</div>
+            <div>
+              <h5>Mobilisasi Unit ke Site</h5>
+              <p>Inspeksi keselamatan K3LH selesai dan armada dikirim ke lokasi proyek.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="arch-card" style="padding:34px;border-radius:16px;">
+          <h3 style="margin:0 0 22px;font-size:17px;font-weight:900;color:#fff;text-transform:uppercase;">
+            <i class="fa fa-briefcase" style="color:var(--gold);"></i> 2. Jalur Penawaran B2B
+          </h3>
+          <div class="step-row">
+            <div class="step-num">1</div>
+            <div>
+              <h5>Kirim Formulir RFQ</h5>
+              <p>Ajukan jumlah unit, tipe kendaraan kustom, durasi, dan lokasi proyek.</p>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-num">2</div>
+            <div>
+              <h5>Negosiasi Komersial</h5>
+              <p>Penyusunan proposal harga korporasi dan syarat pembayaran (Advance / Net30 / Net60).</p>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-num">3</div>
+            <div>
+              <h5>Penandatanganan Kontrak</h5>
+              <p>Penerbitan Surat Perjanjian Sewa Armada (SPA) beserta pencatatan invoice.</p>
+            </div>
+          </div>
+          <div class="step-row" style="margin-bottom:0;">
+            <div class="step-num">4</div>
+            <div>
+              <h5>Assignment &amp; Mobilisasi Fleet</h5>
+              <p>Unit dipetakan pada modul <code>fleet_assignments</code> dan dimobilisasi ke site.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container text-center">
+      <span class="section-tag">Area Operasional</span>
+      <h2 class="section-title">Wilayah Jangkauan</h2>
+      <div class="chip-grid">
+        <span class="chip"><i class="fa fa-map-marker"></i> Jambi &amp; Sekitarnya</span>
+        <span class="chip"><i class="fa fa-map-marker"></i> Pekanbaru &amp; Dumai</span>
+        <span class="chip"><i class="fa fa-map-marker"></i> Palembang &amp; Sumatera Selatan</span>
+        <span class="chip"><i class="fa fa-map-marker"></i> Medan &amp; Sumatera Utara</span>
+        <span class="chip"><i class="fa fa-map-marker"></i> Kalimantan &amp; Proyek Nasional</span>
+      </div>
+      <div style="margin-top:34px;">
+        <a href="armada.html#quote" class="btn btn-gold"><i class="fa fa-file-text"></i> Ajukan Penawaran B2B (Demo)</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;">
+        &copy; 2026 Portfolio Demo &mdash; CV. Setia Hati Zikir Industrial Fleet Rental System.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/fleet-data.js"></script>
+  <script src="js/demo-app.js"></script>
+</body>
+</html>
+

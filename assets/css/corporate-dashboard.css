@@ -1,0 +1,804 @@
+/* CV SETIA HATI ZIKIR - PREMIUM RENTER PORTAL STYLING: corporate-dashboard.css */
+
+:root {
+    --bg-dark: #090d16;
+    --bg-card: #111726;
+    --border-color: rgba(255, 255, 255, 0.06);
+    --gold: #fbbf24;
+    --gold-hover: #f59e0b;
+    --text-white: #ffffff;
+    --text-muted: #8e9bb0;
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --font-primary: 'Inter', 'Segoe UI', sans-serif;
+    --success: #10b981;
+    --warning: #f59e0b;
+    --danger: #ef4444;
+    --info: #3b82f6;
+}
+
+body {
+    background: var(--bg-dark) !important;
+    color: var(--text-white) !important;
+    font-family: var(--font-primary);
+    overflow-x: hidden;
+}
+
+/* Expansive Container for Spacious desktop monitors */
+.portal-container {
+    width: 95%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 40px 0;
+}
+
+/* Sidebar Wrapper Styling */
+.portal-sidebar {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 30px 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    margin-bottom: 25px;
+    transition: var(--transition-smooth);
+}
+
+/* User Card inside Sidebar */
+.user-avatar-container {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.user-avatar-circle {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: rgba(251, 191, 36, 0.1);
+    border: 2px solid var(--gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 12px auto;
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--gold) !important;
+    box-shadow: 0 0 15px rgba(251, 191, 36, 0.15);
+    text-shadow: 0 0 8px rgba(251, 191, 36, 0.3);
+    transition: var(--transition-smooth);
+}
+
+.user-profile-name {
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--text-white) !important;
+    margin-bottom: 4px;
+    letter-spacing: 0.5px;
+}
+
+.user-profile-role {
+    font-size: 11px;
+    color: var(--text-muted) !important;
+    margin-bottom: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.user-badge-pill {
+    display: inline-block;
+    padding: 5px 14px;
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    background: rgba(59, 130, 246, 0.15) !important;
+    color: #60a5fa !important;
+    border: 1px solid rgba(59, 130, 246, 0.3) !important;
+}
+
+/* Sidebar Navigation Items */
+.portal-nav-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.portal-nav-menu li {
+    margin-bottom: 8px;
+}
+
+.portal-nav-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+    border-radius: 8px;
+    color: var(--text-muted) !important;
+    font-size: 13.5px;
+    font-weight: 600;
+    text-decoration: none !important;
+    transition: var(--transition-smooth);
+    border: 1px solid transparent;
+}
+
+.portal-nav-link i {
+    font-size: 14px;
+    margin-right: 10px;
+    width: 18px;
+    text-align: center;
+    transition: var(--transition-smooth);
+}
+
+.portal-nav-link:hover:not(.active) {
+    color: var(--gold) !important;
+    background: rgba(251, 191, 36, 0.04) !important;
+    border-color: rgba(251, 191, 36, 0.15) !important;
+    transform: translateX(4px);
+    box-shadow: 3px 0 10px rgba(251, 191, 36, 0.02);
+}
+
+.portal-nav-link:hover:not(.active) i {
+    color: var(--gold) !important;
+    transform: scale(1.1);
+}
+
+.portal-nav-link.active {
+    color: var(--bg-dark) !important;
+    background: linear-gradient(135deg, var(--gold) 0%, var(--gold-hover) 100%) !important;
+    border-color: transparent !important;
+    box-shadow: 0 4px 15px rgba(245, 158, 11, 0.25) !important;
+    font-weight: 700;
+}
+
+.portal-nav-link.active i {
+    color: var(--bg-dark) !important;
+}
+
+.nav-link-badge-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: var(--danger);
+    box-shadow: 0 0 8px var(--danger);
+    display: inline-block;
+}
+
+.portal-nav-special-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text-white) !important;
+    border: 1px dashed rgba(255, 255, 255, 0.15);
+    text-decoration: none !important;
+    margin-top: 20px;
+    transition: var(--transition-smooth);
+    background: transparent;
+}
+
+.portal-nav-special-btn:hover {
+    color: var(--gold) !important;
+    border-color: var(--gold);
+    background: rgba(251, 191, 36, 0.03);
+}
+
+/* Metric Widget Card */
+.stat-widget-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: var(--transition-smooth);
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.stat-widget-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(251, 191, 36, 0.15);
+}
+
+.stat-widget-info h2 {
+    font-size: 38px;
+    font-weight: 800;
+    color: var(--text-white) !important;
+    margin: 0 0 6px 0;
+    line-height: 1;
+}
+
+.stat-widget-info h4 {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-muted) !important;
+    margin: 0;
+}
+
+.stat-widget-icon {
+    font-size: 24px;
+    color: rgba(255, 255, 255, 0.15);
+}
+
+/* Content Panel Wrapper */
+.portal-main-panel {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    margin-bottom: 30px;
+    min-height: 500px;
+}
+
+.portal-section {
+    display: none;
+}
+
+.portal-section.active {
+    display: block;
+    animation: fadeIn 0.3s ease-out forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Panel Header styling */
+.panel-header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+}
+
+.panel-title {
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    color: var(--text-white) !important;
+    margin: 0;
+}
+
+/* Premium Timeline Tracker styling */
+.timeline-card {
+    background: rgba(9, 13, 22, 0.3);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 22px;
+    margin-bottom: 25px;
+}
+
+.timeline-title {
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.timeline-list {
+    position: relative;
+    padding-left: 25px;
+    list-style: none;
+    margin: 0;
+}
+
+.timeline-list::before {
+    content: '';
+    position: absolute;
+    top: 5px;
+    left: 8px;
+    width: 2px;
+    height: calc(100% - 22px);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-marker {
+    position: absolute;
+    left: -25px;
+    top: 2px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 8px;
+    background: var(--bg-dark);
+    border: 2px solid rgba(255, 255, 255, 0.15);
+    color: var(--text-muted);
+    z-index: 2;
+}
+
+.timeline-item.completed .timeline-marker {
+    background: var(--success);
+    border-color: var(--success);
+    color: var(--bg-dark);
+    box-shadow: 0 0 10px rgba(16, 185, 129, 0.25);
+}
+
+.timeline-item.active .timeline-marker {
+    background: var(--warning);
+    border-color: var(--warning);
+    color: var(--bg-dark);
+    box-shadow: 0 0 10px rgba(245, 158, 11, 0.35);
+}
+
+.timeline-step-title {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--text-white) !important;
+    margin: 0 0 3px 0;
+}
+
+.timeline-item.active .timeline-step-title {
+    color: var(--gold) !important;
+}
+
+.timeline-step-desc {
+    font-size: 11.5px;
+    color: var(--text-muted) !important;
+    margin: 0;
+}
+
+.timeline-step-time {
+    font-size: 10.5px;
+    color: rgba(255, 255, 255, 0.2);
+    margin-top: 3px;
+    font-weight: 600;
+}
+
+/* Custom Table Styling (Explicitly Force All Text Elements High-Contrast) */
+.portal-table-container {
+    background: rgba(9, 13, 22, 0.2);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    /* Use visible to allow dropdowns to overflow */
+    overflow: visible;
+}
+
+@media (min-width: 768px) {
+    .portal-table-container .table-responsive {
+        min-height: 280px;
+        /* Allow horizontal scroll to prevent squishing */
+    }
+}
+
+.portal-table {
+    width: 100%;
+    margin-bottom: 0 !important;
+    border-collapse: collapse;
+}
+
+.portal-table th {
+    background: rgba(18, 24, 38, 0.85) !important;
+    color: var(--text-white) !important;
+    font-size: 12.5px !important;
+    font-weight: 800 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.8px !important;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.1) !important;
+    padding: 16px 18px !important;
+    border-top: none !important;
+    white-space: nowrap;
+}
+
+.portal-table th:first-child {
+    border-top-left-radius: 9px;
+}
+
+.portal-table th:last-child {
+    border-top-right-radius: 9px;
+}
+
+.portal-table td, 
+.portal-table td strong, 
+.portal-table td span {
+    color: rgba(255, 255, 255, 0.95) !important;
+    font-size: 14px !important;
+    vertical-align: middle !important;
+    border-top: none !important;
+    padding: 16px 18px !important;
+    white-space: nowrap;
+}
+
+.portal-table td.wrap-text {
+    white-space: normal !important;
+    min-width: 280px;
+    line-height: 1.6;
+}
+
+.portal-table td a:not(.portal-btn):not(.portal-btn-secondary) {
+    color: var(--gold) !important;
+    font-weight: 800;
+    text-decoration: none !important;
+}
+
+.portal-table td a:not(.portal-btn):not(.portal-btn-secondary):hover {
+    color: var(--gold-hover) !important;
+}
+
+.portal-table tr:hover td {
+    background: rgba(255, 255, 255, 0.01) !important;
+}
+
+.portal-table tr:last-child td {
+    border-bottom: none !important;
+}
+
+.portal-table tr:last-child td:first-child {
+    border-bottom-left-radius: 9px;
+}
+
+.portal-table tr:last-child td:last-child {
+    border-bottom-right-radius: 9px;
+}
+
+/* Beautiful Status Pill Badges */
+.status-pill {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 10.5px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.status-pill.success {
+    background: rgba(16, 185, 129, 0.12) !important;
+    color: var(--success) !important;
+    border: 1px solid rgba(16, 185, 129, 0.2) !important;
+}
+
+.status-pill.warning {
+    background: rgba(245, 158, 11, 0.12) !important;
+    color: var(--warning) !important;
+    border: 1px solid rgba(245, 158, 11, 0.2) !important;
+}
+
+.status-pill.danger {
+    background: rgba(239, 68, 68, 0.12) !important;
+    color: var(--danger) !important;
+    border: 1px solid rgba(239, 68, 68, 0.2) !important;
+}
+
+.status-pill.info {
+    background: rgba(59, 130, 246, 0.12) !important;
+    color: var(--info) !important;
+    border: 1px solid rgba(59, 130, 246, 0.2) !important;
+}
+
+.status-pill.grey {
+    background: rgba(156, 163, 175, 0.12) !important;
+    color: var(--text-muted) !important;
+    border: 1px solid rgba(156, 163, 175, 0.2) !important;
+}
+
+/* Buttons */
+.portal-btn {
+    background: linear-gradient(135deg, var(--gold) 0%, var(--gold-hover) 100%) !important;
+    color: var(--bg-dark) !important;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    transition: var(--transition-smooth);
+    box-shadow: 0 4px 10px rgba(245, 158, 11, 0.15);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-transform: uppercase;
+    text-decoration: none !important;
+    cursor: pointer;
+}
+
+.portal-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 15px rgba(245, 158, 11, 0.3);
+}
+
+.portal-btn-secondary {
+    background: rgba(255, 255, 255, 0.04) !important;
+    color: var(--text-white) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 6px;
+    padding: 7px 14px;
+    font-weight: 600;
+    font-size: 12px;
+    transition: var(--transition-smooth);
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    text-decoration: none !important;
+    cursor: pointer;
+}
+
+.portal-btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.08) !important;
+    border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+.portal-btn-sm {
+    padding: 5px 10px !important;
+    font-size: 11px !important;
+    border-radius: 4px !important;
+}
+
+/* Glassmorphic Form elements */
+.portal-form-group {
+    margin-bottom: 18px;
+}
+
+.portal-form-group label {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--text-white) !important;
+    margin-bottom: 6px;
+    display: block;
+    letter-spacing: 0.5px;
+}
+
+.portal-form-control {
+    background: rgba(9, 13, 22, 0.4) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 6px !important;
+    color: var(--text-white) !important;
+    padding: 10px 14px !important;
+    font-size: 13.5px !important;
+    transition: var(--transition-smooth) !important;
+    box-shadow: none !important;
+    width: 100%;
+}
+
+.portal-form-control:focus {
+    border-color: var(--gold) !important;
+    box-shadow: 0 0 8px rgba(251, 191, 36, 0.12) !important;
+    background: rgba(9, 13, 22, 0.6) !important;
+}
+
+.portal-form-control[readonly],
+.portal-form-control[disabled] {
+    background: rgba(255, 255, 255, 0.02) !important;
+    color: rgba(255, 255, 255, 0.3) !important;
+    border-color: rgba(255, 255, 255, 0.03) !important;
+    cursor: not-allowed;
+}
+
+/* Prevent Black on Black / Dark on Dark dropdown selections */
+.portal-form-control option {
+    background-color: #111726 !important;
+    color: #ffffff !important;
+}
+
+.portal-form-control::placeholder {
+    color: rgba(255, 255, 255, 0.25) !important;
+}
+
+/* Bootstrap Dropdowns Override to prevent dark text on dark backgrounds */
+.dropdown-menu {
+    background-color: #111726 !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5) !important;
+    padding: 5px 0 !important;
+}
+
+.dropdown-menu > li > a {
+    color: rgba(255, 255, 255, 0.85) !important;
+    font-weight: 500 !important;
+    font-size: 12.5px !important;
+    padding: 8px 16px !important;
+    transition: var(--transition-smooth) !important;
+}
+
+.dropdown-menu > li > a:hover {
+    background-color: rgba(255, 255, 255, 0.04) !important;
+    color: var(--gold) !important;
+}
+
+/* File Upload Box */
+.upload-container-box {
+    border: 2px dashed rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+    padding: 25px;
+    text-align: center;
+    background: rgba(9, 13, 22, 0.15);
+    cursor: pointer;
+    transition: var(--transition-smooth);
+    position: relative;
+    overflow: hidden;
+}
+
+.upload-container-box:hover {
+    border-color: var(--gold);
+    background: rgba(251, 191, 36, 0.01);
+}
+
+.upload-container-box i {
+    font-size: 28px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+}
+
+.upload-container-box:hover i {
+    color: var(--gold);
+}
+
+.upload-box-text {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 4px;
+}
+
+.upload-box-subtext {
+    font-size: 10.5px;
+    color: var(--text-muted);
+}
+
+.upload-hidden-input {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+}
+
+/* File Upload Preview & Controller */
+.uploaded-preview-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: rgba(9, 13, 22, 0.5);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin-top: 8px;
+    position: relative;
+}
+
+.uploaded-preview-img {
+    width: 38px;
+    height: 38px;
+    border-radius: 4px;
+    object-fit: cover;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.uploaded-preview-fallback {
+    width: 38px;
+    height: 38px;
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.04);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    color: var(--gold);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.uploaded-preview-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.uploaded-preview-name {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--text-white) !important;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin-bottom: 2px;
+}
+
+.uploaded-preview-size {
+    font-size: 10px;
+    color: var(--text-muted) !important;
+}
+
+.uploaded-preview-actions {
+    display: flex;
+    gap: 6px;
+}
+
+.uploaded-preview-btn {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    width: 26px;
+    height: 26px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    font-size: 11px;
+    transition: var(--transition-smooth);
+    text-decoration: none !important;
+    cursor: pointer;
+}
+
+.uploaded-preview-btn:hover {
+    background: rgba(239, 68, 68, 0.1);
+    border-color: rgba(239, 68, 68, 0.2);
+    color: var(--danger);
+}
+
+.uploaded-preview-btn.view-btn:hover {
+    background: rgba(59, 130, 246, 0.1);
+    border-color: rgba(59, 130, 246, 0.2);
+    color: var(--info);
+}
+
+/* Modal View Document (Ensure High Contrast Text inside Modals) */
+.portal-modal-content {
+    background: #111726 !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6) !important;
+}
+
+.portal-modal-header {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06) !important;
+    padding: 16px 20px !important;
+}
+
+.portal-modal-title {
+    font-size: 15px !important;
+    font-weight: 800 !important;
+    color: white !important;
+}
+
+.portal-modal-body {
+    padding: 20px !important;
+    background: #090d16 !important;
+}
+
+.portal-modal-body,
+.portal-modal-body td,
+.portal-modal-body p,
+.portal-modal-body h4 {
+    color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.portal-modal-body td:first-child {
+    color: var(--text-muted) !important;
+}
+
+.portal-modal-footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.06) !important;
+    padding: 12px 20px !important;
+}
+
+.document-viewer-frame {
+    width: 100%;
+    height: 450px;
+    border: none;
+    background: transparent;
+    border-radius: 6px;
+}

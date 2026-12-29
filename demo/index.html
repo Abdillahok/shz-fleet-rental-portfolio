@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV. Setia Hati Zikir — Portfolio Demo Rental Armada B2B</title>
+  <meta name="description" content="Static portfolio preview untuk aplikasi manajemen rental armada industri migas & tambang CV. Setia Hati Zikir (PHP + MySQLi).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/font-awesome.min.css">
+  <link rel="stylesheet" href="css/demo.css">
+</head>
+<body>
+
+  <div class="demo-ribbon">
+    <strong>PORTFOLIO DEMO (STATIC PREVIEW):</strong> Menggunakan data dummy — tanpa koneksi database atau dokumen asli.
+    <a href="#arsitektur">Lihat Arsitektur Full-Stack</a>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <div class="brand-mark">SHZ</div>
+        <div class="brand-text">
+          <span>Setia Hati Zikir</span>
+          <small>Industrial Fleet Rental</small>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Beranda</a></li>
+        <li><a href="armada.html">Armada</a></li>
+        <li><a href="layanan.html">Layanan</a></li>
+        <li><a href="tentang-kami.html">Tentang Kami</a></li>
+        <li><a href="#arsitektur">Arsitektur</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="cart-btn" data-open-cart>
+          <i class="fa fa-shopping-cart" style="color:var(--gold);"></i>
+          <span>Keranjang</span>
+          <span class="cart-badge">0</span>
+        </button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+          <i class="fa fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Slideshow -->
+  <section class="hero">
+    <div class="hero-slide active" style="background-image:url('assets/images/shz_hero_hilux.png');"></div>
+    <div class="hero-slide" style="background-image:url('assets/images/shz_hero_mining_truck.png');"></div>
+    <div class="hero-slide" style="background-image:url('assets/images/shz_hero_water_tank.png');"></div>
+    <div class="hero-slide" style="background-image:url('assets/images/shz_hero_triton.png');"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+      <span class="pill-badge"><i class="fa fa-shield"></i> B2B Fleet Management System</span>
+      <h1>Solusi Transportasi Tangguh untuk Industri Migas &amp; Tambang</h1>
+      <p>Penyediaan armada site-ready beserta platform digital untuk pemesanan multi-unit, penawaran kontrak B2B, pelacakan invoice, dan perawatan kendaraan.</p>
+      <div class="hero-cta">
+        <a href="armada.html" class="btn btn-gold"><i class="fa fa-truck"></i> Eksplor Armada</a>
+        <a href="#arsitektur" class="btn btn-outline"><i class="fa fa-code"></i> Studi Kasus Sistem</a>
+      </div>
+    </div>
+
+    <div class="hero-dots" aria-label="Kontrol Slideshow">
+      <button type="button" class="hero-dot active" aria-label="Slide 1"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 2"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 3"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 4"></button>
+    </div>
+  </section>
+
+  <!-- System Stats Strip -->
+  <div class="container">
+    <div class="stats-strip">
+      <div class="stat-box">
+        <strong>16</strong>
+        <span>Tabel Database Relasional</span>
+      </div>
+      <div class="stat-box">
+        <strong>3</strong>
+        <span>Role Portal (Publik, B2B, Admin)</span>
+      </div>
+      <div class="stat-box">
+        <strong>SPA</strong>
+        <span>Workflow Kontrak &amp; Invoice</span>
+      </div>
+      <div class="stat-box">
+        <strong>OTP</strong>
+        <span>Pemulihan Akun via SMTP</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mitra Industri -->
+  <section class="section section-mesh">
+    <div class="container">
+      <div class="section-head center">
+        <h2 class="section-title gold-underline">Dipercaya Oleh Mitra Industri</h2>
+      </div>
+      <div class="grid-3">
+        <div class="glass-card text-center">
+          <div class="icon-box"><i class="fa fa-industry"></i></div>
+          <h3>Operasi Drilling &amp; Migas</h3>
+          <p>Penyediaan armada 4x4 site-ready dan tenaga kerja lapangan bersertifikasi untuk operasi pengeboran.</p>
+        </div>
+        <div class="glass-card text-center">
+          <div class="icon-box"><i class="fa fa-cog"></i></div>
+          <h3>Maintenance Rig</h3>
+          <p>Dukungan kendaraan operasional dan truk khusus untuk menjaga kelancaran aktivitas perawatan rig.</p>
+        </div>
+        <div class="glass-card text-center">
+          <div class="icon-box"><i class="fa fa-building"></i></div>
+          <h3>Proyek &amp; Logistik Site</h3>
+          <p>Pengelolaan sewa jangka panjang dengan kontrak SPA, penugasan armada, dan penagihan terpusat.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Armada Unggulan (rendered dynamically by demo-app.js) -->
+  <section class="section section-radial">
+    <div class="container">
+      <div class="section-head split">
+        <div>
+          <span class="section-tag">Katalog Demo</span>
+          <h2 class="section-title">Armada Unggulan</h2>
+          <p class="section-subtitle">Klik unit untuk melihat detail spesifikasi, kalkulator durasi sewa, dan simulasi keranjang multi-unit.</p>
+        </div>
+        <a href="armada.html" class="btn btn-outline btn-sm">Lihat Semua Armada <i class="fa fa-arrow-right"></i></a>
+      </div>
+      <div class="grid-3" id="featuredFleetGrid"></div>
+    </div>
+  </section>
+
+  <!-- Komitmen Kami -->
+  <section class="section">
+    <div class="container">
+      <div class="grid-2" style="align-items:center;">
+        <div>
+          <span class="section-tag">Standar Operasional</span>
+          <h2 class="section-title">Komitmen Kami</h2>
+          <p class="section-subtitle" style="margin-bottom:28px;">Setiap unit dan proses operasional dirancang mengutamakan keselamatan kerja serta meminimalkan downtime di lapangan.</p>
+
+          <div class="commit-item">
+            <div class="commit-icon"><i class="fa fa-check-circle"></i></div>
+            <div>
+              <h4>Keselamatan Tanpa Kompromi</h4>
+              <p>Armada dilengkapi standar K3LH/HSE, APAR, P3K, GPS Tracking, dan kesiapan IVMS untuk akses area tambang/migas.</p>
+            </div>
+          </div>
+          <div class="commit-item">
+            <div class="commit-icon"><i class="fa fa-refresh"></i></div>
+            <div>
+              <h4>Keandalan &amp; Pemeliharaan Terjadwal</h4>
+              <p>Riwayat servis, KM/jam operasional, dan biaya perawatan tercatat terstruktur pada modul maintenance admin.</p>
+            </div>
+          </div>
+          <div class="commit-item">
+            <div class="commit-icon"><i class="fa fa-users"></i></div>
+            <div>
+              <h4>SDM Pengemudi Bersertifikasi</h4>
+              <p>Dukungan opsi pengemudi berlisensi (SIM B1/B2) dengan perhitungan biaya otomatis pada alur pemesanan.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="skew-frame">
+          <img src="assets/images/shz_hero_hilux.png" alt="Armada Double Cabin Site Ready">
+          <div class="floating-stat">
+            <strong>100%</strong>
+            <span>Standar HSE<br>Terpenuhi</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Full-Stack Architecture Showcase (Portfolio Highlight) -->
+  <section class="section section-deep" id="arsitektur">
+    <div class="container">
+      <div class="section-head center">
+        <span class="section-tag">Developer Portfolio Case Study</span>
+        <h2 class="section-title gold-underline">Arsitektur Sistem Full-Stack</h2>
+        <p class="section-subtitle" style="margin-top:16px;">Tampilan statis ini adalah preview frontend dari aplikasi lengkap <strong>PHP 8 Native + MySQLi</strong> dengan 3 portal terintegrasi.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="arch-card">
+          <h4><i class="fa fa-globe"></i> Portal Publik &amp; Individual</h4>
+          <ul class="arch-list">
+            <li>Katalog &amp; detail armada (<code>car-listing.php</code>, <code>vehical-details.php</code>)</li>
+            <li>Keranjang multi-unit &amp; batch checkout (<code>process_cart_booking.php</code>)</li>
+            <li>Cek bentrok jadwal otomatis via <code>cek_booking</code></li>
+            <li>Profil user, upload KTP/KK &amp; reset password OTP SMTP</li>
+          </ul>
+        </div>
+
+        <div class="arch-card">
+          <h4><i class="fa fa-briefcase"></i> Portal Korporat (B2B)</h4>
+          <ul class="arch-list">
+            <li>Registrasi perusahaan &amp; verifikasi NPWP/SIUP (<code>corporate-register.php</code>)</li>
+            <li>Permintaan penawaran kustom (<code>corporate-quote-request.php</code>)</li>
+            <li>Dashboard kontrak SPA &amp; armada (<code>corporate-dashboard.php</code>)</li>
+            <li>Pemantauan tagihan &amp; status pembayaran (<code>invoices</code>)</li>
+          </ul>
+        </div>
+
+        <div class="arch-card">
+          <h4><i class="fa fa-cogs"></i> Panel Admin &amp; Operasional</h4>
+          <ul class="arch-list">
+            <li>CRUD armada, merek &amp; dokumen STNK/KIR/SIO (<code>admin/mobil.php</code>)</li>
+            <li>Manajemen sewa, kontrak SPA &amp; verifikasi bayar (<code>admin/sewa.php</code>)</li>
+            <li>Riwayat servis &amp; biaya maintenance (<code>admin/servis.php</code>)</li>
+            <li>Cetak &amp; export laporan operasional (<code>admin/laporan*.php</code>)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="text-align:center;margin-top:34px;">
+        <a href="armada.html" class="btn btn-gold"><i class="fa fa-play-circle"></i> Coba Simulasi Katalog &amp; Booking</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section section-mesh" id="contact">
+    <div class="container">
+      <div class="grid-2" style="align-items:start;">
+        <div>
+          <span class="section-tag">Hubungi Kami</span>
+          <h2 class="section-title">Informasi Kontak (Demo)</h2>
+          <p class="section-subtitle">Pada versi produksi, kontak diambil secara dinamis dari tabel <code>contactusinfo</code> dan pesan pengunjung disimpan ke tabel <code>contactus</code>.</p>
+
+          <ul class="contact-list">
+            <li>
+              <i class="fa fa-map-marker"></i>
+              <div>
+                <strong>Kantor Operasional (Contoh)</strong>
+                <span>Kota Jambi, Indonesia (alamat asli disembunyikan pada mode portfolio)</span>
+              </div>
+            </li>
+            <li>
+              <i class="fa fa-phone"></i>
+              <div>
+                <strong>Telepon / WhatsApp (Contoh)</strong>
+                <span>+62 812-0000-0000</span>
+              </div>
+            </li>
+            <li>
+              <i class="fa fa-envelope"></i>
+              <div>
+                <strong>Surel Resmi (Contoh)</strong>
+                <span>demo@example.com</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="form-card">
+          <h3 style="margin:0 0 22px;font-size:20px;font-weight:900;text-transform:uppercase;">Kirim Pesan (Simulasi)</h3>
+          <form data-demo-form="contact">
+            <div class="form-group">
+              <label class="field-label" for="cName">Nama Lengkap</label>
+              <input id="cName" type="text" class="form-control" placeholder="Contoh: Budi Santoso" required>
+            </div>
+            <div class="form-group">
+              <label class="field-label" for="cEmail">Email</label>
+              <input id="cEmail" type="email" class="form-control" placeholder="budi@perusahaan.com" required>
+            </div>
+            <div class="form-group">
+              <label class="field-label" for="cPhone">No. Telepon / WhatsApp</label>
+              <input id="cPhone" type="text" class="form-control" placeholder="0812xxxxxxx" required>
+            </div>
+            <div class="form-group">
+              <label class="field-label" for="cMsg">Pesan Anda</label>
+              <textarea id="cMsg" class="form-control" rows="4" placeholder="Tuliskan kebutuhan armada atau pertanyaan Anda..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold btn-block"><i class="fa fa-paper-plane"></i> Kirim Pesan Simulasi</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h6>CV. Setia Hati Zikir</h6>
+          <p>Layanan manajemen armada khusus untuk operasi Minyak, Gas &amp; Pertambangan di Indonesia. Halaman ini merupakan versi statis portfolio dengan data dummy.</p>
+        </div>
+        <div>
+          <h6>Navigasi</h6>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="armada.html">Armada</a></li>
+            <li><a href="layanan.html">Layanan</a></li>
+            <li><a href="tentang-kami.html">Tentang Kami</a></li>
+          </ul>
+        </div>
+        <div>
+          <h6>Showcase</h6>
+          <ul>
+            <li><a href="#arsitektur">Arsitektur Sistem</a></li>
+            <li><a href="armada.html#quote">Quote B2B (Demo)</a></li>
+            <li><a href="#contact">Form Kontak (Demo)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h6>Standar</h6>
+          <div class="cert-row">
+            <div class="cert-box" title="HSE Ready"><i class="fa fa-shield"></i></div>
+            <div class="cert-box" title="SMK3 Compliance"><i class="fa fa-check-square-o"></i></div>
+            <div class="cert-box" title="Safety First"><i class="fa fa-warning"></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Portfolio Demo &mdash; CV. Setia Hati Zikir Industrial Fleet Rental System (PHP &amp; MySQLi).
+    </div>
+  </footer>
+
+  <script src="js/fleet-data.js"></script>
+  <script src="js/demo-app.js"></script>
+</body>
+</html>
+
